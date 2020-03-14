@@ -6,7 +6,7 @@ In this tutorial, learn how to quickly setup MFA for admin accounts. If you have
 
 1. Open up **Azure Active Directory**
 
-https://
+![](https://github.com/mhughesinv/azuresecurity10/blob/master/ig/azuremennu.png)
 
 2. Enter the **Users** section within **Manage**
 
