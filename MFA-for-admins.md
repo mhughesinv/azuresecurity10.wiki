@@ -23,15 +23,15 @@ In this tutorial, learn how to quickly setup MFA for admin accounts. If you have
 ![](https://github.com/mhughesinv/azuresecurity10/blob/master/ig/MFAMENU.PNG)
 
 
-5. Enter the **Service Settings** menu and select the authentication methods in which you would prefer to use for MFA
-* a. Call to phone
-* b. Test message to phone
-* c. Notification through app
-* d. Verification code from mobile app or hardware token
+5. Enter the **Service Settings** menu and select the authentication methods in which you would prefer to use for MFA. You should have the option for the following
+* Call to phone
+* Test message to phone
+* Notification through app
+* Verification code from mobile app or hardware token
 
 
 6. Select the users that would need the policy assigning to
-* a. Select **enable**
+* Select **enable**
 
 
 7. Upon logging in as that user, you will be requested to complete the MFA setup such as entering your mobile phone number for SMS or creating a code through an app.
