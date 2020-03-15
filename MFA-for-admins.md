@@ -24,14 +24,14 @@ In this tutorial, learn how to quickly setup MFA for admin accounts. If you have
 
 
 5. Enter the **Service Settings** menu and select the authentication methods in which you would prefer to use for MFA
-a.Call to phone
-b.Test message to phone
-c.Notification through app
-d.Verification code from mobile app or hardware token
+* a. Call to phone
+* b. Test message to phone
+* c. Notification through app
+* d. Verification code from mobile app or hardware token
 
 
 6. Select the users that would need the policy assigning to
-  a.	Select **enable**
+* a. Select **enable**
 
 
 7. Upon logging in as that user, you will be requested to complete the MFA setup such as entering your mobile phone number for SMS or creating a code through an app.
