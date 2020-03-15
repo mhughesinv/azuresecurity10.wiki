@@ -12,7 +12,7 @@ In this tutorial, learn how to quickly setup MFA for admin accounts. If you have
 
 3. Find the **Multi-Factor Authentication** button across the top
 
-https://
+![](https://github.com/mhughesinv/azuresecurity10/blob/master/ig/MFA.png)
 
 4. In the page that opens, you will see two settings for **Users** and **Service Settings**
 
