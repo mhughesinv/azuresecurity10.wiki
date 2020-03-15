@@ -16,7 +16,7 @@ In this tutorial, learn how to quickly setup MFA for admin accounts. If you have
 
 4. In the page that opens, you will see two settings for **Users** and **Service Settings**
 
-https://
+![](https://github.com/mhughesinv/azuresecurity10/blob/master/ig/MFAMENU.PNG)
 
 5. Enter the **Service Settings** menu
   a. Select the methods which you will prefer to enable the MFA
