@@ -30,12 +30,12 @@ In this task, you will first browse the built-in policy definitions using the Az
 
 3.  The Azure Policy blade will open. Click on **Definitions** to show the list of available policy definitions.
 
+![](https://github.com/mhughesinv/azuresecurity10/blob/master/ig/region3.png)
+
+
+4.  Use the filters and search to find the policy definition called **Only Approved VM Extensions should be Installed**.
+
 ![](https://github.com/mhughesinv/azuresecurity10/blob/master/ig/extension1.PNG)
-
-
-4.  Use the filters and search to find the policy definition called **Allowed locations**.
-
-![](https://github.com/mhughesinv/azuresecurity10/blob/master/ig/region4.png)
 
 
 
