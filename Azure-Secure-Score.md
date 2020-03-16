@@ -9,7 +9,7 @@ Security Center also provides you with an Overall secure score.
 
 Overall secure score is an accumulation of all your recommendation scores. You can view your overall secure score across your subscriptions or management groups, depending on what you select. The score will vary based on subscription selected and the active recommendations on these subscriptions.
 
-# Exercise 1: Improve your secure score in Azure Security Center.
+# Improve your secure score in Azure Security Center.
 ## Task 1: View the secure score in the Azure Portal.
 In the Azure dashboard, click Security Center and then click Secure score.
 
@@ -41,5 +41,3 @@ Click any of the recommendations in the Secure Score blade.
 The recommendation shows which threats your workload is exposed to if the remediation steps are not taken.
 
 ![](https://github.com/mhughesinv/azuresecurity10/blob/master/ig/secscore3.png)
-
-**Results:** In this lab, you learned how to improve your secure score in Azure Security Center
