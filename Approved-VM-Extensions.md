@@ -38,27 +38,16 @@ In this task, you will first browse the built-in policy definitions using the Az
 ![](https://github.com/mhughesinv/azuresecurity10/blob/master/ig/extension1.PNG)
 
 
-
-    **Note:** This policy only restricts resource locations, not resource group locations. There is a separate policy for 'Allowed locations for resource groups'.
-
-
-5.  Click on the **Allowed locations** policy definition to open the definition details view. 
-
-    **Note**: Policy definitions take an array of locations as parameters. A policy rule is an ‘if-then’ statement. The ‘if’ clause checks to see if the resource location is included in the parameterized list, and if not the ‘then’ clause denies the resource creation.
-
-![](https://github.com/mhughesinv/azuresecurity10/blob/master/ig/region5.png)
-
-
-1.  Click **Assign**.
+5.  Click **Assign**.
 
 ![](https://github.com/mhughesinv/azuresecurity10/blob/master/ig/extension2.PNG)
 
 
 
 
-2.  Click the Elipsis (...) button and assign the policy to your Subscription and the **myResourceGroup** resource group then click **Select**.
+6.  Click the Elipsis (...) button and assign the policy to your Subscription and the **myResourceGroup** resource group then click **Select**.
 
-![](https://github.com/mhughesinv/azuresecurity10/blob/master/ig/region7.png)
+![](https://github.com/mhughesinv/azuresecurity10/blob/master/ig/extension3.PNG)
 
 
 
