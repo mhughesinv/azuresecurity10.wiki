@@ -3,15 +3,15 @@
 
 **Scenario**
 
-In this module, you'll learn about Role-Based Access Control as the foundation to organizing and managing an organization's administrative access based on the principle of least privilege. You will also review Azure Active Directory concepts, as well as gain insight into the threat landscape and security risks that are exposed to IT organizations through breach of privileged access. Lessons include:
+Learn about Role-Based Access Control as the foundation to organizing and managing an organization's administrative access based on the principle of least privilege. You will also review Azure Active Directory concepts, as well as gain insight into the threat landscape and security risks that are exposed to IT organizations through breach of privileged access. Lessons include:
 
 - Role-Based Access Control
-- Azure Active Directory (Refresher)
+- Azure Active Directory
 - Protecting Privileged Access in the Environment
 
 # Introduction to Identity Protection in Azure
 
-## Exercise 1: Role-Based Access Control
+## Role-Based Access Control
 
 ### Task 1: Create a User
 
@@ -109,7 +109,7 @@ You should now have 3 users in your Azure AD
 
 ![](https://github.com/mhughesinv/azuresecurity10/blob/master/ig/rbac5.png)
 
-## Exercise 2: Practice - RBAC
+## Practice - RBAC
 
 ### Task 1: Create a resource group
 
@@ -169,7 +169,7 @@ In RBAC, to remove access, you remove a role assignment.
 1.  In the remove role assignment message that appears, choose **Yes**.  
    
   
-## Exercise 3:  Role-based Access Control (RBAC) using PowerShell
+## Role-based Access Control (RBAC) using PowerShell
 
 
 In this exercise you use PowerShell to :
@@ -264,5 +264,3 @@ To remove access for users, groups, and applications, use `Remove-AzRoleAssignme
 
 1.  Close the **Cloud Shell**.  
 
-
-**Results**: You have now completed this lab.
