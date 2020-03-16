@@ -51,7 +51,7 @@ In this task, you will first browse the built-in policy definitions using the Az
 
 1.  Click **Assign**.
 
-![](https://github.com/mhughesinv/azuresecurity10/blob/master/ig/region6.png)
+![](https://github.com/mhughesinv/azuresecurity10/blob/master/ig/extension2.PNG)
 
 
 
