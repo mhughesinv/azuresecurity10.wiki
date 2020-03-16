@@ -54,7 +54,7 @@ In this task, you will first browse the built-in policy definitions using the Az
 
 1.  Click **Next** to proceed to the **Parameters** tab. In this tab you can  provide values for parameters that are specified in the policy defintion. Select **UK South** as the allowed location.
 
-![](https://github.com/mhughesinv/azuresecurity10/blob/master/ig/extension4.PNG)
+![](https://github.com/mhughesinv/azuresecurity10/blob/master/ig/extension4.1.PNG)
 
 
 2.  Click **Review + create**, followed by **Create** to create the policy assignment. 
