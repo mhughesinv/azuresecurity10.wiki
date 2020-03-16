@@ -83,7 +83,7 @@ In this task, you will verify that the policy assignment created in the previous
    
 
 4.  Select a size for the VM and then select **Select**.
-5.  Access defaults for **disks**, **management **and **networking**
+5.  Access defaults for **disks**, **management** and **networking**
 6.  Under **Advanced**, select **Extensions** and select **Network Watcher for Linux**.  
 7.  Select **Review + Create** at the bottom left corner, select **Create** to start VM deployment.
 
