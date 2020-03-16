@@ -63,20 +63,30 @@ In this task, you will first browse the built-in policy definitions using the Az
 
 ### Task 2: Verify the Azure Policy Assignment
 
-In this task, you will verify that the policy assignment created in the previous task is effective by attempting to create a virtual network in both a permitted region and a different region.
+In this task, you will verify that the policy assignment created in the previous task is effective by attempting to create a virtual machine and installing an unapproved VM extension.
 
-1.  Click **Virtual Networks** on the Hub menu.
+## Create virtual machines
 
-2.  On the **Virtual Networks** blade, click **+ Add**
-3.  First, you will try to create a virtual network in East US. Since this is not an allowed location, the request should be blocked. Complete in the **Create virtual network** blade as follows:
+1.  Select **+ Create a resource** found on the upper left corner of the Azure portal.
+2.  Select **Compute**, and then select **Linux Ubuntu 18.04 LTS**.
+3.  Enter, or select, the following information, and accept the defaults for the remaining settings:
 
-    -   Name: **myVnet**
-    -   Address space: **10.0.0.0/16**
-    -   Resource group: **myResourceGroup**
-    -   Location: **East US**
-    -   Address range: **10.0.0.0/24**
+    |Setting|Value|
+    |---|---|
+    |Subscription| Select your subscription.|
+    |Resource group| Select **create new** .|
+    |Name|myVmTest|
+    |Location| Select **East US**.|
+    |User name| Enter a user name of your choosing.|
+    |Password| Enter a password of your choosing |
 
-    Leave the other settings at their default values and click **Create**.
+   
+
+4.  Select a size for the VM and then select **Select**.
+5.  Access defaults for **disks**, **management **and **networking**
+6.  Under **Advanced**, select **Extensions** and select **Network Watcher for Linux**.  
+7.  Select **Review + Create** at the bottom left corner, select **Create** to start VM deployment.
+
 
 ![](https://github.com/mhughesinv/azuresecurity10/blob/master/ig/extension5.PNG)
   
