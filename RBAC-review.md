@@ -54,7 +54,7 @@ In this module, you'll learn about Role-Based Access Control as the foundation t
       New-AzureADUser -DisplayName "Mark" -PasswordProfile $PasswordProfile     -UserPrincipalName "Mark@yourdomain.onmicrosoft.com" -AccountEnabled $true -MailNickName "Mark"
       ```
  
-https://github.com/mhughesinv/azuresecurity10/blob/master/ig/rbac3.png
+![](https://github.com/mhughesinv/azuresecurity10/blob/master/ig/rbac3.png)
 
 9.  Run the following comamand to get a list of the users in Azure AD 
 
@@ -64,7 +64,7 @@ https://github.com/mhughesinv/azuresecurity10/blob/master/ig/rbac3.png
  
 10.  Change the Azure cloud shell to azure CLI mode with Bash by using the drop down menu
 
-https://github.com/mhughesinv/azuresecurity10/blob/master/ig/rbac4.png
+![](https://github.com/mhughesinv/azuresecurity10/blob/master/ig/rbac4.png)
 
 11.  Enter the following command in **azure CLI** to create a user in Azure CLI **replacing yourdomain** with the domain you noted earlier.
  
@@ -107,8 +107,7 @@ You should now have 3 users in your Azure AD
 
 21.  In the **Active Directory blade** click **Groups** and confirm you have **4** groups
 
-https://github.com/mhughesinv/azuresecurity10/blob/master/ig/rbac5.png
-
+![](https://github.com/mhughesinv/azuresecurity10/blob/master/ig/rbac5.png)
 
 ## Exercise 2: Practice - RBAC
 
@@ -138,7 +137,7 @@ In RBAC, to grant access, you create a role assignment.
 
 1.  Choose **Access control (IAM)** to see the current list of role assignments.
 
-https://github.com/mhughesinv/azuresecurity10/blob/master/ig/rbac6.png
+![](https://github.com/mhughesinv/azuresecurity10/blob/master/ig/rbac6.png)
 
 1.  Choose **Add** to open the **Add role assignment** pane.
 
@@ -163,7 +162,7 @@ In RBAC, to remove access, you remove a role assignment.
 
 1.  In the list of role assignments, add a checkmark next to user with the Virtual Machine Contributor role.
   
-https://github.com/mhughesinv/azuresecurity10/blob/master/ig/rbac7.png
+![](https://github.com/mhughesinv/azuresecurity10/blob/master/ig/rbac7.png)
 
 1.  Choose **Remove**.
 
@@ -208,7 +207,7 @@ To grant access for the user, you use the New-AzRoleAssignment command to assign
       New-AzRoleAssignment -SignInName bill@yourdomain.onmicrosoft.com -RoleDefinitionName "Reader" -Scope $subScope  
       ```
   
-https://github.com/mhughesinv/azuresecurity10/blob/master/ig/rbac8.png
+![](https://github.com/mhughesinv/azuresecurity10/blob/master/ig/rbac8.png)
   
 1.  Assign the Contributor role to the user at the resource group scope using the following command:
   
@@ -225,8 +224,7 @@ https://github.com/mhughesinv/azuresecurity10/blob/master/ig/rbac8.png
       Get-AzRoleAssignment -SignInName bill@yourdomain.onmicrosoft.com -Scope $subScope
       ```
 
-https://github.com/mhughesinv/azuresecurity10/blob/master/ig/rbac9.png
-
+![](https://github.com/mhughesinv/azuresecurity10/blob/master/ig/rbac9.png)
     In the output, you can see that the Reader role has been assigned to the RBAC Tutorial User at the subscription scope.
 
 2.  To verify the access for the resource group, use the Get-AzRoleAssignment command to list the role assignments using the following command:
