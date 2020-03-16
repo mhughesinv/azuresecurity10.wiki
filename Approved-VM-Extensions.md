@@ -43,7 +43,7 @@ In this task, you will first browse the built-in policy definitions using the Az
 
 
 
-6.  Click the Elipsis (...) button and assign the policy to your Subscription and a test resource group then click **Select**.
+6.  Click the Elipsis (...) button and assign the policy to your Subscription and the Test-RG resource group. Then click **Select**.
 
 ![](https://github.com/mhughesinv/azuresecurity10/blob/master/ig/extension3.PNG)
 
