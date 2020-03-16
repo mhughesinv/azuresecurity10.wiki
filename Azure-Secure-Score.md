@@ -18,7 +18,8 @@ At the top you can see Secure score highlights:
 The Overall secure score represents the score per policies, per selected subscription
 Secure score by category shows you which resources need the most attention
 Top recommendations by secure score impact provides you with a list of the recommendations that will improve your secure score the most if you implement them.
-https://github.com/mhughesinv/azuresecurity10/raw/master/ig/azuresec1.png
+
+![](https://github.com/mhughesinv/azuresecurity10/raw/master/ig/azuresec1.png)
 
 Note: The sum of the secure score of each subscription does not equal the overall secure score. The secure score is a calculation based on the ratio between your healthy resources and your total resources per recommendation, not a sum of secure scores across your subscriptions.
 
@@ -26,7 +27,7 @@ Click View recommendations to see the recommendations for that subscription that
 
 In the list of recommendations, you can see that for each recommendation there is a column that represents the Secure score impact. This number represents how much your overall secure score will improve if you follow the recommendations. For example, in the screen below, if you Remediate vulnerabilities in container security configurations, your secure score will increase by 35 points.
 
-https://github.com/mhughesinv/azuresecurity10/raw/master/ig/azuresec2.png
+![](https://github.com/mhughesinv/azuresecurity10/raw/master/ig/azuresec2.png)
 
 ## Task 2: View the individual secure scores.
 In addition, to view individual secure scores, you can find these within the individual recommendation blade.
@@ -39,6 +40,6 @@ Click any of the recommendations in the Secure Score blade.
 
 The recommendation shows which threats your workload is exposed to if the remediation steps are not taken.
 
-https://github.com/mhughesinv/azuresecurity10/raw/master/ig/azuresec3.png
+![](https://github.com/mhughesinv/azuresecurity10/raw/master/ig/azuresec3.png)
 
 **Results:** In this lab, you learned how to improve your secure score in Azure Security Center
