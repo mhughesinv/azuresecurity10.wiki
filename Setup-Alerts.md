@@ -1,8 +1,6 @@
-### Task 3: Enable Send me emails about alerts 
+### Enable Send me emails about alerts 
 
 Select Cost Management + Billing.
-
-Note: The following steps will not work with an Azure Pass subscription but reamins in this lab in order to identify the steps requried in a Real World scenrio.
 
 The Contact info screen is displayed.
 
@@ -24,7 +22,7 @@ Azure Security Center will recommend that you provide security contact details f
 
 ![](https://github.com/mhughesinv/azuresecurity10/blob/master/ig/alerts2.png)
 
-### Task 4: Enable Send email also to subscription owners 
+### Enable Send email also to subscription owners 
 
 
 Azure Security Center will recommend that you provide security contact details for your Azure subscription if you haven't already.
