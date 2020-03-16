@@ -80,24 +80,11 @@ In this task, you will verify that the policy assignment created in the previous
 
     Leave the other settings at their default values and click **Create**.
 
-![](https://github.com/mhughesinv/azuresecurity10/blob/master/ig/region9.png)
+![](https://github.com/mhughesinv/azuresecurity10/blob/master/ig/extension5.PNG)
   
-4.  Once you click create you will see a validation error. Click the error to open the error details.
+4.  Once you click create you will see a validation error
 
-![](https://github.com/mhughesinv/azuresecurity10/blob/master/ig/region10.png)
-
-
-5.  You will see the error states you are disallowed by policy.
-
-![](https://github.com/mhughesinv/azuresecurity10/blob/master/ig/region11.png)
+![](https://github.com/mhughesinv/azuresecurity10/blob/master/ig/extension6.PNG)
 
 
-
-6.  Change the resource location to **UK South** as this is the location permitted by the policy. Click **Create** again and verify that the operation is successful.
-
-**Summary**
-
-In this exercise, you learned to use Azure policy by browsing the built-in policy definitions and creating a policy assignment.
-
-**Results**: You have now completed this lab.
 
