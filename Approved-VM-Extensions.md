@@ -45,26 +45,16 @@ In this task, you will first browse the built-in policy definitions using the Az
 
 
 
-6.  Click the Elipsis (...) button and assign the policy to your Subscription and the **myResourceGroup** resource group then click **Select**.
+6.  Click the Elipsis (...) button and assign the policy to your Subscription and a test resource group then click **Select**.
 
 ![](https://github.com/mhughesinv/azuresecurity10/blob/master/ig/extension3.PNG)
-
-
-
-3.  Complete the remainder of the policy assignment **Basics** tab with the following settings:
-
-    -   Exclusions: **Leave blank**
-    -   Assignment name: **Allow UK South for myResourceGroup**
-    -   Description: **Allow resources to be created in UK South Only for myResourceGroup**
-    -   Policy enforcement: **Enabled**
-    -   Assigned by: **Your name**
 
 
 
 
 1.  Click **Next** to proceed to the **Parameters** tab. In this tab you can  provide values for parameters that are specified in the policy defintion. Select **UK South** as the allowed location.
 
-![](https://github.com/mhughesinv/azuresecurity10/blob/master/ig/region8.png)
+![](https://github.com/mhughesinv/azuresecurity10/blob/master/ig/extension4.PNG)
 
 
 2.  Click **Review + create**, followed by **Create** to create the policy assignment. 
