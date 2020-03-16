@@ -1,8 +1,6 @@
 # Azure Policy Region Deployment
 
-In this lab, you will learn to use Azure Policy to do some of the more common tasks related to creating, assigning, and managing policies across your organization, such as:
-
-> - Assign a policy to enforce a condition for resources you create in the future
+In this lab, you will learn to use Azure Policy to do some of the more common tasks related to creating, assigning, and managing policies across your organization.
 
 ## Exercise 1: Using Azure Policy
 
